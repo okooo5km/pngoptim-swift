@@ -20,8 +20,8 @@ let package = Package(
     .binaryTarget(
       name: "PNGOptimCore",
       url:
-        "https://github.com/okooo5km/pngoptim-swift/releases/download/v0.6.3/PNGOptimCore.xcframework.zip",
-      checksum: "c413792e1592dedf3d14aeabfff81276a70b1addf00e39e48e3fd08608b5ddf4"
+        "https://github.com/okooo5km/pngoptim-swift/releases/download/v0.6.4/PNGOptimCore.xcframework.zip",
+      checksum: "5d56691eb1dc4651b4400dc39ba1c8eb74abdf2346c759d0d18e2a486a604390"
     ),
     // C header + modulemap bridge
     .target(
